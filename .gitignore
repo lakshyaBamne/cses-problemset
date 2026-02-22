@@ -1,0 +1,9 @@
+*.exe
+*.x
+*.o
+*.logs
+*.txt
+
+__pycache__/
+.vscode/
+temp/
